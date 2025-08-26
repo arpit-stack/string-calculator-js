@@ -5,6 +5,11 @@ test('should return 0 for an empty string', () => {
 test('should return number when only one number is provided', () => {
   expect(add("5")).toBe(5);
 });
+
+test('should return sum of two comma-separated numbers', () => {
+    expect(add("1,2")).toBe(3);
+});
+  
   
 
   
