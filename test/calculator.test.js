@@ -21,6 +21,11 @@ test('should handle newline as a valid delimiter', () => {
 test('should support custom delimiters defined with //', () => {
   expect(add("//;\n1;2")).toBe(3);
 });
+
+test('should throw an error for negative numbers', () => {
+  expect(() => add("1,-2")).toThrow("negative numbers not allowed: -2");
+});
+  
   
   
   
