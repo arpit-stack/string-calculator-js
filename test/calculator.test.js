@@ -1,5 +1,5 @@
 test('should return 0 for an empty string', () => {
-    expect(add("")).toBe(0);
+  expect(add("")).toBe(0);
 });
 
 test('should return number when only one number is provided', () => {
@@ -7,8 +7,13 @@ test('should return number when only one number is provided', () => {
 });
 
 test('should return sum of two comma-separated numbers', () => {
-    expect(add("1,2")).toBe(3);
+  expect(add("1,2")).toBe(3);
 });
+
+test('should return sum of multiple comma-separated numbers', () => {
+  expect(add("1,2,3,4")).toBe(10);
+});
+  
   
   
 
