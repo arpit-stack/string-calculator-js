@@ -13,6 +13,11 @@ test('should return sum of two comma-separated numbers', () => {
 test('should return sum of multiple comma-separated numbers', () => {
   expect(add("1,2,3,4")).toBe(10);
 });
+
+test('should handle newline as a valid delimiter', () => {
+    expect(add("1\n2,3")).toBe(6);
+});
+  
   
   
   
